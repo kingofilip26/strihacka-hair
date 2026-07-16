@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Střihačka hair</title>
+    <meta name="title" content="Grilli - Amazing & Delicious Food">
+    <meta name="description" content="This is a Restaurant html remplate made by codewithsadee">
+
+    <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Forum&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/style.css">
+
+<link rel="preload" as="image" href="onas.jpg">
+<link rel="preload" as="image" href="image1.png">
+<link rel="preload" as="image" href="image12.png">
+</head>
+<body id="top">
+    
+    <div class="preload" data-preload>
+        <div class="circle"></div>
+        <p class="text">Stříhačka</p>
+    </div>
+
+<div class="topbar">
+    <div class="container">
+        <address class="topbar-item">
+            <div class="icon">
+                <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+            </div>
+            <span class="span">
+                Dobrovského 36
+                        74101 Nový Jičín
+                        Česká republika
+            </span>
+        </address>
+
+        <div class="separator"></div>
+        <div class="topbar-item item-2">
+            <div class="icon">
+                <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+            </div>
+            <span class="span">
+                Po - Pa : 8:00 - 18:00
+            </span>
+        </div>
+        <a href="tel:11234567890" class="topbar-item link">
+            <div class="icon">
+                <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
+            </div>
+            <span class="span">123456789</span>
+        </a>
+        <div class="separator"></div>
+        <a href="mailto:booking@restaurant.com" class="topbar-item link">
+            <div class="icon">
+                <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+            </div>
+            <span class="span">budfresh@strihacka.hair</span>
+        </a>
+    </div>
+</div>
+
+<header class="header" data-header>
+    <div class="container">
+        <a class="logo" href="#">
+            <img src="logo-removebg-preview (14).png" width="160" height="50" alt="Grilli - Home">
+        </a>
+        <nav class="navbar" data-navbar>
+            <button class="close-btn" aria-label="close menu" data-nav-toggler>
+                <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+            </button>
+            <a class="logo" href="#">
+                <img src="logo-removebg-preview (14).png" width="160" height="50" alt="Grilli - Home">
+            </a>
+            <ul class="navbar-list">
+                <li class="navbar-item">
+            <a href="#home" class="navbar-link hover-underline active">
+                <div class="separator"></div>
+                <div class="span">Domů</div>
+            </a>
+                </li>
+                <li class="navbar-item">
+                    <a href="#menu" class="navbar-link hover-underline">
+                        <div class="separator"></div>
+                        <div class="span">Služby</div>
+                    </a>
+                        </li>
+                        <li class="navbar-item">
+                            <a href="#about" class="navbar-link hover-underline">
+                                <div class="separator"></div>
+                                <div class="span">O nás</div>
+                            </a>
+                        </li>
+                        <li class="navbar-item">
+                            <a href="#features" class="navbar-link hover-underline">
+                                <div class="separator"></div>
+                                <div class="span">Galerie</div>
+                            </a>
+                                </li>
+                                <li class="navbar-item">
+                                    <a href="#event" class="navbar-link hover-underline">
+                                        <div class="separator"></div>
+                                        <div class="span">Kontakty</div>
+                                    </a>
+                                        </li>
+                
+            </ul>
+
+            <div class="text-center">
+                <p class="headline-1 navbar-title">Navštiv nás</p>
+
+                <address class="body-4">Dobrovského 36 74101 Nový Jičín Česká republika</address>
+
+                <p class="body-4 navbar-text">Otevřeno: 8:00 - 18:00</p>
+                <a href="mailto:booking@grilli.com" class="body-4 sidebar-link">budfresh@strihacka.hair</a>
+                <div class="separator"></div>
+                <p class="contact-label">zavolej nám</p>
+                <a href="tel:88123123456" class="body-1 contact-number hover-underline">
+                    +420 123 456 789
+                </a>
+            </div>
+        </nav>
+
+        <a href="#" class="btn btn-secondary btnHeader">
+            <span class="text text-1">Rezervovat termín</span>
+            <span class="text text-2"aria-hidden="true">rezervovat termín</span>                             
+        </a>
+        <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
+            <span class="line line-1"></span>
+            <span class="line line-2"></span>
+            <span class="line line-3"></span>
+        </button>
+        <div class="overlay" data-nav-toggler data-overlay></div>
+    </div>
+</header>
+
+<main>
+    <article>
+
+
+        <section class="hero text-center" aria-label="home" id="home">
+            <ul class="hero-slide" data-hero-slider>
+                <li class="slider-item active" data-hero-slider-item>
+                    <div class="slider-bg">
+                        <img class="img-cover" src="onas.jpg" width="1880" height="950" alt="">
+                    </div>
+                    <p class="label-2 section-subtitle slider-reveal">Připomeneme ti, jaké to je cítit se fresh.</p>
+
+                    <h1 class="display-1 hero-title slider-reveal">
+                        Stříhačka
+                    </h1>
+
+                    <p class="body-2 hero-text slider-reveal">Barbershop v Novém Jičíně, odkud budeš vždy odcházet fresh.</p>
+
+                    <a href="" class="btn btn-primary slider-reveal">
+                        <span class="text text-1">Rezervace</span>
+                        <span class="text text-2" aria-hidden="true">Rezervace</span>
+                    </a>
+                </li>
+                <li class="slider-item active" data-hero-slider-item>
+                    <div class="slider-bg">
+                        <img class="img-cover" src="onas.jpg" width="1880" height="950" alt="">
+                    </div>
+                    <p class="label-2 section-subtitle slider-reveal">Nejlepší Barbershop v Novém Jičíně</p>
+
+                    <h1 class="display-1 hero-title slider-reveal">
+                       Stříhačka
+                    </h1>
+
+                    <p class="body-2 hero-text slider-reveal">Barbershop v Novém Jičíně, odkud budeš vždy odcházet fresh.</p>
+
+                    <a href="" class="btn btn-primary slider-reveal">
+                        <span class="text text-1">Rezervace</span>
+                        <span class="text text-2" aria-hidden="true">Rezervace</span>
+                    </a>
+                </li>
+                <li class="slider-item active" data-hero-slider-item>
+                    <div class="slider-bg">
+                        <img class="img-cover" src="onas.jpg" width="1880" height="950" alt="">
+                    </div>
+                    <p class="label-2 section-subtitle slider-reveal">Chceš být fresh přijď k nám!</p>
+
+                    <h1 class="display-1 hero-title slider-reveal">
+                        Stříhačka
+                    </h1>
+
+                    <p class="body-2 hero-text slider-reveal">Barbershop v Novém Jičíně, odkud budeš vždy odcházet fresh.</p>
+
+                    <a href="" class="btn btn-primary slider-reveal">
+                        <span class="text text-1">Rezervace</span>
+                        <span class="text text-2" aria-hidden="true">Rezervace</span>
+                    </a>
+                </li>
+            </ul>
+
+            <button class="slider-btn prev" aria-label="slide to previous" data-prev-btn>
+                <ion-icon name="chevron-back"></ion-icon>
+            </button>
+
+            <button class="slider-btn next" aria-label="slide to next" data-next-btn>
+                <ion-icon name="chevron-forward"></ion-icon>
+            </button>
+
+            <a href="" class="hero-btn has-after">
+                <img src="./assets/images/hero-icon.png" width="48" height="48" alt="booking icon">
+                <span class="label-2 text-center span">Rezervuj si křeslo</span>
+            </a>
+
+
+        </section>
+
+
+
+
+        <section class="section service bg-black-10 text-center" aria-label="service">
+            <div class="container">
+                <p class="section-subtitle label-2">Nabídka služeb</p>
+                <h2 class="headline-1 section-title"></h2>
+
+                <p class="section-text">Stříháme s radostí</p>
+
+                <ul class="grid-list">
+                    <li>
+                        <div class="service-card">
+                            <a href="#" class="has-before hover:shine">
+                                <figure class="card-banner img-holder" style="--width:285; --height:336;">
+                                    <img src="image1.png" loading="lazy" width="285" height="336" alt="Breakfast" class="img-cover">
+                                </figure>
+                            </a>
+
+                            <div class="card-content">
+                                <h3 class="title-4 card-title">
+                                    <a href="#">Nejlepší střihy</a>
+                                </h3>
+
+                                <a href="" class="btn-text hover-underline label-2">Naše práce</a>
+                            </div>
+
+                        </div>
+                    </li>
+                    <li>
+                        <div class="service-card">
+                            <a href="#" class="has-before hover:shine">
+                                <figure class="card-banner img-holder" style="--width:285 ; --height:336 ;">
+                                    <img src="image6.png" loading="lazy" width="285" height="336" alt="Appetizers" class="img-cover">
+                                </figure>
+                            </a>
+
+                            <div class="card-content">
+                                <h3 class="title-4 card-title">
+                                    <a href="#">Nejlepší střihy</a>
+                                </h3>
+
+                                <a href="" class="btn-text hover-underline label-2">Naše práce</a>
+                            </div>
+
+                        </div>
+                    </li>
+                    <li>
+                        <div class="service-card">
+                            <a href="#" class="has-before hover:shine">
+                                <figure class="card-banner img-holder" style="--width:285 ; --height:336 ;">
+                                    <img src="image9.png" loading="lazy" width="285" height="336" alt="Drinks" class="img-cover">
+                                </figure>
+                            </a>
+
+                            <div class="card-content">
+                                <h3 class="title-4 card-title">
+                                    <a href="#">Nejlepší střihy</a>
+                                </h3>
+
+                                <a href="" class="btn-text hover-underline label-2">Naše práce</a>
+                            </div>
+
+                        </div>
+                    </li>
+                </ul>
+
+                <img src="./assets/images/shape-1.png" width="246" height="412" loading="lazy" alt="shape" class="shape shape-1 move-anim">
+                <img src="./assets/images/shape-2.png" width="343" height="345" loading="lazy" alt="shape" class="shape shape-2 move-anim">
+            </div>
+        </section>
+
+
+        <section class="section about text-center" aria-labelledby="about-label" id="about">
+            <div class="container">
+                <div class="about-content">
+                    <p class="label-2 section-subtitle" id="about-label">Náš Příběh</p>
+                    <h2 class="headline-1 section-title">Naše práce nás baví</h2>
+                    <p class="section-text">
+                        Náš příběh se nezačal psát u trendů z internetu, ale u respektu k poctivému řemeslu. Když jsme zakládali Střihačku, měli jsme v hlavě jedinou vizi: vytvořit místo, kde se čas na chvíli zastaví. Místo, kam chlapi nechodí jen pro rychlý sestřih, ale pro zážitek, který k muži odjakživa patří.
+                    </p>
+                    <div class="contact-label">Rezervuj si místo přes telefon</div>
+                    <a href="tel:+80400123 4567" class="body-1 contact-number hover-underline">
+                        +420 123 456 789
+                    </a>
+                    <a href="" class="btn btn-primary">
+                        <span class="text text-1">Rezervovat</span>
+                        <span class="text text-2" aria-hidden="true">rezervovat</span>
+                    </a>
+                </div>
+                <figure class="about-banner">
+                    <img src="onas.jpg" loading="lazy" width="570" height="570" data-parallax-item data-parallax-speed="1" alt="about banner" class="w-100">
+                    <div class="abs-img abs-img-1 has-before" data-parallax-item data-parallax-speed="1.75">
+                        <img src="onas.jpg" width="285" height="285" loading="lazy" alt="" class="w-100">
+                    </div>
+                    <div class="abs-img abs-img-2 ">
+                        <img src="./assets/images/badge-2.png" alt="" width="133" height="134" loading="lazy">
+                    </div>
+                    
+                </figure>
+                
+            </div>
+        </section>
+
+
+        <section class="special-dish text-center" aria-labelledby="dish-label">
+            <div class="special-dish-banner">
+                <img src="image1.png" loading="lazy" width="940" height="900" alt="special dish" class="img-cover">
+            </div>
+
+            <div class="special-dish-content bg-black-10">
+                <div class="container">
+                    <img src="./assets/images/badge-1.png" alt="badge" width="28" height="41" loading="lazy" class="abs-img">
+
+                    <p class="section-subtitle label-2">Přijď k nám</p>
+                    <h2 class="headline-1 section-title">Nejlepší Barbershop v Novém Jičíně</h2>
+
+                    <p class="section-text">Místo kde se čas zastaví, zrelaxuješ a budeš odcházet jako nový člověk.</p>
+
+                    <div class="wrapper">
+                        
+                        <span class="span body-1">490 KČ</span>
+                    </div>
+
+                    <a href="#" class="btn btn-primary">
+                        <span class="text text-1">Rezervovat</span>
+                        <span class="text text-2" aria-hidden="true">Rezervovat</span>
+                    </a>
+                </div>
+            </div>
+
+            <img src="./assets/images/shape-4.png" width="179" height="359" loading="lazy" alt="" class="shape shape-1">
+
+            
+        </section>
+
+
+
+        
+
+
+
+        <section aria-label="testimonials" style="background-image: url('/onas.jpg');" class="section testi text-center has-bg-image">
+            <div class="container">
+                <div class="quote">”</div>
+
+                <p class="headline-2 testi-text">"Dva šikovní kluci, ostříhali jak mě tak moje děti, na jedničku s hvězdičkou"</p>
+
+                <div class="wrapper">
+                    <div class="separator"></div>
+                    <div class="separator"></div>
+                    <div class="separator"></div>
+                </div>
+                <div class="profile">
+                    <img src="./assets/images/testi-avatar.jpg" loading="lazy" width="100" height="100" alt="Sam Johnson" class="img">
+
+                    <p class="label-2 profile-name">Marek Novotný</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="reservation">
+            <div class="container">
+                <div class="form reservation-form bg-black-10">
+                    <form action="" class="form-left">
+                        <h2 class="headline-1 text-center">Online rezervace</h2>
+
+                        <p class="form-text text-center">
+                            Zavolej nám <a href="tel:88123123456" class="link">+420 123 456 789</a>
+                            
+                        </p>
+
+                        <div class="input-wrapper">
+                            <input type="text" name="name" placeholder="Tvoje Jméno" autocomplete="off" class="input-field">
+
+                            <input type="tel" name="phone" placeholder="Telefonní číslo" autocomplete="off"  class="input-field">
+                        </div>
+
+                        <div class="input-wrapper">
+                            <div class="icon-wrapper">
+                                <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+                                <select name="person" class="input-field">
+                                    <option value="1-person">1 osoba</option>
+                                    <option value="2-person">2 osoby</option>
+                                    <option value="3-person">3 osoby</option>
+                                    <option value="4-person">4 osoby</option>
+                                    <option value="5-person">5 osob</option>
+                                    <option value="6-person">6 osob</option>
+                                    <option value="7-person">7 osob</option>
+                                </select>
+                                <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
+                            </div>
+                            <div class="icon-wrapper">
+                                <ion-icon name="calendar-clear-outline" aria-hidden="true"></ion-icon>
+                                <input type="date" name="reservation-date" class="input-field">
+                                <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
+                            </div>
+                            <div class="icon-wrapper">
+                                <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+                                <select name="person" class="input-field">
+                                    <option value="08:00am">08 : 00</option>
+                                    <option value="09:00am">09 : 00</option>
+                                    <option value="010:00am">10 : 00</option>
+                                    <option value="011:00am">11 : 00</option>
+                                    <option value="012:00am">12 : 00</option>
+                                    <option value="012:00am">13 : 00</option>
+                                    <option value="012:00am">14 : 00</option>
+                                    <option value="012:00am">15 : 00</option>
+                                    <option value="012:00am">16 : 00</option>
+                                    <option value="012:00am">17 : 00</option>
+                                    <option value="012:00am">18 : 00</option>
+                                    
+                                </select>
+                                <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
+                            </div>
+                        </div>
+                        <textarea class="input-field" name="zpráva" autocomplete="off" placeholder="Message"></textarea>
+
+                        <button type="submit" class="btn btn-secondary">
+                            <span class="text-text-1"></span>
+                            <span class="text-text-2" aria-hidden="true">Rezervovat</span>
+                        </button>
+                    </form>
+
+                    <div class="form-right text-center" style="background-image:url('./assets/images/form-pattern.png')">
+                        
+                        <h2 class="headline-1 text-center">Kontaktuj nás</h2>
+
+                        <p class="contact-label">Zavolej nám</p>
+
+                        <a href="tel:88123123456" class="body-1 contact-number hover-underline">
+                            +420 123 456 789
+                        </a>
+                        <div class="separator"></div>
+                        <p class="contact-label">Lokace</p>
+
+                        <address class="body-4">
+                            Dobrovského 36 74101 Nový Jičín Česká republika</address>
+                        
+                       
+                        <p class="contact-label">Otevírací doba</p>
+                        <p class="body-4">Pondělí - Pátek<br>
+                            8:00 - 18:00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="section features text-center" aria-label="features">
+            <div class="container">
+                <p class="section-subtitle label-2">Proč příjít k nám</p>
+                <h2 class="headline-1 section-title">Naše silné stránky</h2>
+
+                <ul class="grid-list">
+                    <li class="feature-item">
+                        <div class="feature-card">
+                            <div class="card-icon">
+                                <img src="./assets/images/features-icon-4.png" width="100" height="80" loading="lazy" alt="icon">
+                            </div>
+                            <h3 class="title-2 card-title">Jsme Precizní</h3>
+                            <p class="label-1 card-text">Od nás odejdeš fresh</p>
+                        </div>
+                    </li>
+
+                    <li class="feature-item">
+                        <div class="feature-card">
+                            <div class="card-icon">
+                                <img src="./assets/images/features-icon-2.png" width="100" height="80" loading="lazy" alt="icon">
+                            </div>
+                            <h3 class="title-2 card-title">Jsme mladí</h3>
+                            <p class="label-1 card-text">Jsme mladí kluci a práce nás baví</p>
+                        </div>
+                    </li>
+                    <li class="feature-item">
+                        <div class="feature-card">
+                            <div class="card-icon">
+                                <img src="./assets/images/features-icon-4.png" width="100" height="80" loading="lazy" alt="icon">
+                            </div>
+                            <h3 class="title-2 card-title">Praxe</h3>
+                            <p class="label-1 card-text">Máme mnoholeté zkušenosti</p>
+                        </div>
+                    </li>
+                    <li class="feature-item">
+                        <div class="feature-card">
+                            <div class="card-icon">
+                                <img src="./assets/images/features-icon-2.png" width="100" height="80" loading="lazy" alt="icon">
+                            </div>
+                            <h3 class="title-2 card-title">Soustředěnost</h3>
+                            <p class="label-1 card-text">Na naši práci se 100% soustředíme</p>
+                        </div>
+                    </li>
+
+                </ul>
+
+               
+
+                
+            </div>
+        </section>
+
+
+
+        <section class="section event bg-black-10" aria-label="event">
+            <div class="container">
+                <p class="section-subtitle label-2 text-center">Nejlepší střihy</p>
+
+                <h2 class="section-title headline-1 text-center">Naše práce</h2>
+
+                <ul class="grid-list">
+                    <li>
+                        <div class="event-card has-before hover:shine">
+                            <div class="card-banner img-holder" style="--width: 350; --height: 450;">
+                                <img loading="lazy" src="image12.png" height="450" width="350" alt="Flavor soo good you will try to eat with your eyes." class="img-cover">
+                                <time class="publish-date label-2" datetime="2022-09-15">15/09/2025</time>
+                            </div>
+                            <div class="card-content">
+                                <p class="card-subtitle label-2 text-center">Střih 1</p>
+
+                                <h3 class="card-title title2 text-center">Perfektní fade cut</h3>
+
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="event-card has-before hover:shine">
+                            <div class="card-banner img-holder" style="--width: 350; --height: 450;">
+                                <img loading="lazy" src="image6.png" height="450" width="350" alt="Healthy food" class="img-cover">
+                                <time class="publish-date label-2" datetime="2022-09-15">08/09/2025</time>
+                            </div>
+                            <div class="card-content">
+                                <p class="card-subtitle label-2 text-center">Střih 2</p>
+
+                                <h3 class="card-title title2 text-center">Perfektní fade cut</h3>
+                                
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="event-card has-before hover:shine">
+                            <div class="card-banner img-holder" style="--width: 350; --height: 450;">
+                                <img loading="lazy" src="image3.png" height="450" width="350" alt="Recipie" class="img-cover">
+                                <time class="publish-date label-2" datetime="03-09-2022">03/09/2025</time>
+                            </div>
+                            <div class="card-content">
+                                <p class="card-subtitle label-2 text-center">Střih 3</p>
+
+                                <h3 class="card-title title2 text-center">Perfektní fade cut</h3>
+                                
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+
+                <a href="" class="btn btn-primary">
+                    <span class="text text-1">Více o nás</span>
+
+                    <span class="text text-2" aria-hidden="true">Více o nás</span>
+                </a>
+            </div>
+        </section>
+
+    </article>
+</main>
+
+
+<footer class="footer section has-bg-image text-center" style="background-image:url('onas.jpg') ;">
+    <div class="container">
+        <div class="footer-top grid-list">
+            <div class="footer-brand has-before has-after">
+                <a class="logo" href="#">
+                    <img src="logo-removebg-preview (14).png" width="160" height="50" loading="lazy" alt="grilli home">
+                </a>
+                <address class="body-4">
+                    Dobrovského 36 74101 Nový Jičín Česká republika
+
+                </address>
+                <a href="mailto:booking@grilli.com" class="body-4 contact-link">budfresh@strihacka.hair</a>
+
+                <a href="tel:88123123456" class="body-4 contact-link">Zavolej nám : +420 123 456 789</a>
+                <p class="body-4">Otevřeno : 08:00 - 18:00</p>
+                <div class="wrapper">
+                    <div class="separator"></div>
+                    <div class="separator"></div>
+                    <div class="separator"></div>
+                </div>
+               
+               
+                <form action="" class="input-wrapper">
+                    <div class="icon-wrapper">
+                        <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+
+                        <input type="email" name="email-address" placeholder="Tvůj email" autocomplete="off" class="input-field">
+                    </div>
+                    <button type="submit" class="btn btn-secondary">
+                        <span class="text text-1">Rezervace</span>
+                        <span class="text text-2" aria-hidden="true">Rezervace</span>
+                    </button>
+                </form>
+            </div>
+
+            <ul class="footer-list">
+                <li>
+                    <a href="" class="label-2 footer-link hover-underline">Domů</a>
+                </li>
+                <li>
+                    <a href="" class="label-2 footer-link hover-underline">O nás</a>
+                </li>
+                <li>
+                    <a href="" class="label-2 footer-link hover-underline">Služby</a>
+                </li>
+                <li>
+                    <a href="" class="label-2 footer-link hover-underline">Galerie</a>
+                </li>
+                <li>
+                    <a href="" class="label-2 footer-link hover-underline">Kontakty</a>
+                </li>
+                
+            </ul>
+            <ul class="footer-list">
+                <li>
+                    <a href="" class="label-2 footer-link hover-underline">Facebook</a>
+                </li>
+                <li>
+                    <a href="" class="label-2 footer-link hover-underline">Instagram</a>
+                </li>
+                <li>
+                    <a href="" class="label-2 footer-link hover-underline">Twitter</a>
+                </li>
+                <li>
+                    <a href="" class="label-2 footer-link hover-underline">Youtube</a>
+                </li>
+                <li>
+                    <a href="" class="label-2 footer-link hover-underline">Google Mapy</a>
+                </li>
+                
+            </ul>
+        </div>
+        <div class="footer-bottom">
+            <p class="copyright">&copy; 2026  Strihacka | Vytvořil <a target="_blank" href="https://github.com/codewithsadee" class="link">Filip Jiřík</a></p>
+        </div>
+    </div>
+</footer>
+
+
+    <a href="#top" class="back-top-btn active" aria-label="back to top" data-back-top-btn>
+        <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
+    </a>
+
+    <script src="./assets/js/script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
